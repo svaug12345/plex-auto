@@ -10,3 +10,9 @@ local.properties
 # Clé de signature : JAMAIS dans le dépôt (elle est dans les secrets GitHub)
 *.jks
 *.keystore
+
+# Ajouts du ménage du 12 déc. 2026 : fichiers produits par la compilation ou par le système
+.kotlin/
+*.apk
+*.aab
+Thumbs.db
